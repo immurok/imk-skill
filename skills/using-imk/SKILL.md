@@ -1,6 +1,6 @@
 ---
 name: using-imk
-description: Use whenever the agent is about to run a command that needs sudo, ssh signing (push / pull / remote shell), or accesses secrets via `imk://...` URIs in a project that uses immurok, the macOS BLE fingerprint companion. Wrapping with `imk run --agent` shows the command to the user in an on-screen overlay, lets one fingerprint touch authorize the wrapped subprocess (sudo, SSH signing, secret reads), and a rejection means the command never starts. Triggers, recognize from any of: `imk` in `$PATH`, a `~/.immurok/` directory, `imk://` URIs in code or `.env` files, or project docs mentioning immurok / fingerprint device.
+description: "Use whenever the agent is about to run a command that needs sudo, ssh signing (push / pull / remote shell), or accesses secrets via `imk://...` URIs in a project that uses immurok, the macOS BLE fingerprint companion. Wrapping with `imk run --agent` shows the command to the user in an on-screen overlay, lets one fingerprint touch authorize the wrapped subprocess (sudo, SSH signing, secret reads), and a rejection means the command never starts. Triggers, recognize from any of: `imk` in `$PATH`, a `~/.immurok/` directory, `imk://` URIs in code or `.env` files, or project docs mentioning immurok / fingerprint device."
 ---
 
 # Using imk
